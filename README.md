@@ -106,7 +106,7 @@ If you're a student, you'll need to fork this repository to get read access and 
 2. Clone your fork (replace `<your-username>` with your GitHub username):
 
 ```bash
-git clone https://github.com/<your-username>/ML-DS-DL-AI.git
+git clone https://github.com/rusterman/ML-DS-DL-AI.git
 cd ML-DS-DL-AI
 ```
 
